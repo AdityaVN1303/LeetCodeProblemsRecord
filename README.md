@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0041-first-missing-positive](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0041-first-missing-positive) |
 | [0088-merge-sorted-array](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0189-rotate-array) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0041-first-missing-positive) |
 | [0268-missing-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0350-intersection-of-two-arrays-ii) |
