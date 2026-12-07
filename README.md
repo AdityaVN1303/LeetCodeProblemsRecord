@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0414-third-maximum-number) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0645-set-mismatch) |
 ## Math
 |  |
@@ -67,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0875-koko-eating-bananas](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0875-koko-eating-bananas) |
@@ -109,4 +113,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/1903-largest-odd-number-in-string) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/AdityaVN1303/LeetCodeProblemsRecord/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
