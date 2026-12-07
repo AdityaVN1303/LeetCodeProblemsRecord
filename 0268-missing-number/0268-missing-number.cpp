@@ -1,13 +1,22 @@
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
-        int fullRange = 0;
-        int currentRange = 0;
-        for(int i=0; i<nums.size(); ++i){
-            fullRange ^= i;
-            currentRange ^= nums[i];
+        int i=0;
+        int n = nums.size();
+        while(i < n){
+            int correctIdx = nums[i];
+            if(correctIdx < n && nums[correctIdx] != correctIdx){
+                swap(nums[i] , nums[correctIdx]);
+            }
+            else{
+                ++i;
+            }
         }
-        fullRange ^= nums.size();
-        return fullRange ^ currentRange;
+
+        for(int i=0; i<n; ++i){
+            if(nums[i] != i) return i;
+        }
+
+        return n;
     }
 };
